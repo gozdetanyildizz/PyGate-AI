@@ -1,0 +1,24 @@
+# Python bytecode ve önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortam (Virtual Environment) klasörleri
+venv/
+env/
+myenv/
+.env
+
+# Uygulama sırasında oluşan geçici dosyalar
+temp_target.py
+temp_project/
+*.pdf
+
+# Streamlit ve IDE ayarları
+.streamlit/
+.vscode/
+.idea/
+
+# İşletim sistemi dosyaları
+Thumbs.db
+.DS_Store

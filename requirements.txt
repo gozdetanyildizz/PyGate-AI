@@ -1,0 +1,5 @@
+radon==6.0.1
+bandit==1.7.5
+langchain          # AI entegrasyonu için
+openai             # Veya kullanacağın modelin kütüphanesi
+rich               # Terminal çıktılarını renklendirmek için (opsiyonel)
